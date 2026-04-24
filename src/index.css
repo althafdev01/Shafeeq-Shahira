@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Great+Vibes&family=Amiri:ital@0;1&family=Cinzel:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --crimson: #5a0a1a;
+  --crimson-deep: #3d0610;
+  --crimson-mid: #7a1528;
+  --gold: #c9a45c;
+  --gold-light: #e8c97e;
+  --gold-pale: #f5e8c4;
+  --cream: #faf5ec;
+  --parchment: #f0e8d5;
+  --text-dark: #2a1208;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--parchment);
+  color: var(--text-dark);
+  font-family: 'Cormorant Garamond', serif;
+  overflow-x: hidden;
+}
+
+.font-script { font-family: 'Great Vibes', cursive; }
+.font-arabic { font-family: 'Amiri', serif; }
+.font-display { font-family: 'Cinzel', serif; }
+
+.grain::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.3;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--crimson-deep); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.gold-shimmer {
+  background: linear-gradient(90deg, #c9a45c 0%, #e8c97e 40%, #fffbe8 50%, #e8c97e 60%, #c9a45c 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes float-petal {
+  0% { transform: translateY(-20px) rotate(0deg) translateX(0px); opacity: 0; }
+  10% { opacity: 0.6; }
+  50% { transform: translateY(50vh) rotate(360deg) translateX(30px); }
+  90% { opacity: 0.3; }
+  100% { transform: translateY(105vh) rotate(720deg) translateX(-20px); opacity: 0; }
+}
+
+.petal {
+  position: fixed;
+  pointer-events: none;
+  animation: float-petal linear infinite;
+  z-index: 2;
+}
+
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201, 164, 92, 0.5); }
+  50% { box-shadow: 0 0 0 10px rgba(201, 164, 92, 0); }
+}
+
+.countdown-box { animation: pulse-gold 2.5s ease-in-out infinite; }
+
+@keyframes candle-flicker {
+  0%, 100% { transform: scaleY(1) rotate(-1deg); opacity: 1; }
+  33% { transform: scaleY(1.05) rotate(1deg); opacity: 0.9; }
+  66% { transform: scaleY(0.95) rotate(-0.5deg); opacity: 0.95; }
+}
+
+.candle-flame { animation: candle-flicker 1.8s ease-in-out infinite; transform-origin: bottom center; }
+
+@keyframes spin-slow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes spin-slow-reverse { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+
+.spin-slow { animation: spin-slow 20s linear infinite; }
+.spin-slow-reverse { animation: spin-slow-reverse 15s linear infinite; }
+
+.arch-shape { border-radius: 50% 50% 0 0 / 12% 12% 0 0; }
+
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a45c, #e8c97e, #c9a45c, transparent);
+}
