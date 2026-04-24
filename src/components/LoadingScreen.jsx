@@ -19,7 +19,7 @@ export default function LoadingScreen({ onComplete }) {
 
   return (
     <motion.div
-      className="fixed inset-0 z-[9999] flex flex-col items-center justify-center"
+      className="fixed inset-0 z-9999 flex flex-col items-center justify-center"
       style={{ background: 'linear-gradient(160deg, #3d0610 0%, #5a0a1a 50%, #2a0408 100%)' }}
       exit={{ opacity: 0, scale: 1.05 }}
       transition={{ duration: 0.8, ease: 'easeInOut' }}
