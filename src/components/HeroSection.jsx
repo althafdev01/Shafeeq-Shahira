@@ -117,8 +117,8 @@ export default function HeroSection() {
         </motion.p>
 
         <motion.div variants={item} className="mt-10 space-y-1">
-          <p className="font-script text-6xl md:text-7xl gold-shimmer" style={{ lineHeight: 1.2 }}>
-            Fathima Shahira
+          <p className="font-script text-4xl md:text-5xl  gold-shimmer" style={{ lineHeight: 1.2 }}>
+            Shahira Muhammed
           </p>
           <p className="text-sm tracking-widest" style={{ color: 'rgba(201,164,92,0.7)' }}>
             D/O Late Muhammed Umer AP
@@ -134,7 +134,7 @@ export default function HeroSection() {
         </motion.div>
 
         <motion.div variants={item} className="space-y-1">
-          <p className="font-script text-6xl md:text-7xl gold-shimmer" style={{ lineHeight: 1.2 }}>
+          <p className="font-script md:text-5xl  gold-shimmer" style={{ lineHeight: 1.2 }}>
             Shafeeq Siddiq
           </p>
           <p className="text-sm tracking-widest" style={{ color: 'rgba(201,164,92,0.7)' }}>

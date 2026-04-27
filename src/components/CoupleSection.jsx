@@ -151,7 +151,7 @@ export default function CoupleSection() {
 
       <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 lg:gap-12">
         <CoupleCard
-          name="Fathima Shahira"
+          name="Shahira Muhammed"
           title="Bride"
           relation="D/O Late Muhammed Umer AP"
           side="left"

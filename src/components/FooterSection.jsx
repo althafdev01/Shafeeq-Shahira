@@ -93,7 +93,7 @@ export default function FooterSection() {
         animate={inView ? { opacity: 1 } : {}}
         transition={{ duration: 1, delay: 0.6 }}
       >
-        <p className="font-script text-3xl" style={{ color: '#c9a45c' }}>Fathima Shahira</p>
+        <p className="font-script text-3xl" style={{ color: '#c9a45c' }}>Shahira Muhammed</p>
         <span className="font-script text-2xl" style={{ color: 'rgba(201,164,92,0.5)' }}>&amp;</span>
         <p className="font-script text-3xl" style={{ color: '#c9a45c' }}>Shafeeq Siddiq</p>
       </motion.div>
